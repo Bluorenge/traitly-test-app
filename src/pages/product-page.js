@@ -1,5 +1,3 @@
-import React from "react";
-
 import BestSelling from "../components/best-selling";
 import Product from '../components/product';
 

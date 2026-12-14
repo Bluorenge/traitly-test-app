@@ -1,6 +1,4 @@
-import React, { Component } from "react";
-/** @jsx jsx */
-import { jsx } from "@emotion/core";
+import { Component } from "react";
 import styled from "@emotion/styled";
 import { Dot } from "pure-react-carousel";
 

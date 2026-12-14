@@ -1,7 +1,6 @@
-import React, { Component } from "react";
+import { Component } from "react";
 import { Link } from "react-router-dom";
-/** @jsx jsx */
-import { css, jsx, Global } from "@emotion/core";
+import { css, Global } from "@emotion/react";
 import styled from "@emotion/styled";
 import { CarouselProvider, Slider, Slide } from "pure-react-carousel";
 

@@ -1,6 +1,4 @@
-import React, { Component } from "react";
-/** @jsx jsx */
-import { css, jsx } from "@emotion/core";
+import { Component } from "react";
 import styled from "@emotion/styled";
 
 import { Link } from "react-router-dom";

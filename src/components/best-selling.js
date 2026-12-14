@@ -1,6 +1,5 @@
-import React, { Component } from "react";
-/** @jsx jsx */
-import { css, jsx, Global } from "@emotion/core";
+import { Component } from "react";
+import { css, Global } from "@emotion/react";
 import styled from "@emotion/styled";
 import { CarouselProvider, Slider, Slide } from "pure-react-carousel";
 

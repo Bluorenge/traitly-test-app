@@ -1,7 +1,7 @@
-import React, { Component } from "react";
-import { HashRouter as Router, Route } from "react-router-dom";
+import { Component } from "react";
+import { HashRouter as Router, Route, Routes } from "react-router-dom";
 
-import { Global, css } from "@emotion/core";
+import { Global, css } from "@emotion/react";
 
 import DataApp from "./services/data-sevice";
 import { AppProvider } from "./services/context-app";
@@ -72,8 +72,10 @@ export default class App extends Component {
               }
             `}
           />
-          <Route exact path="/" component={CatalogPage} />
-          <Route path="/product" component={ProductPage} />
+          <Routes>
+            <Route path="/" element={<CatalogPage />} />
+            <Route path="/product/*" element={<ProductPage />} />
+          </Routes>
         </AppProvider>
       </Router>
     );
